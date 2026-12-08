@@ -1,0 +1,8 @@
+services:
+  jupyter:
+    build: .
+    image: bank-churn
+    ports:
+      - "127.0.0.1:8888:8888"   # only reachable from your own computer
+    volumes:
+      - .:/app                  # bind mount: changes are saved to this folder
