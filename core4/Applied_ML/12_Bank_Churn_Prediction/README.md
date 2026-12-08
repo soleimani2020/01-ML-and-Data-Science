@@ -30,3 +30,13 @@ Stop with `Ctrl + C`, then `docker compose down`.
 - The notebook downloads the data from Hugging Face (`An24/Churn_Modelling`), so the container needs internet access the first time.
 - `--build` is only needed the first time, or after changing `requirements.txt` or the `Dockerfile`.
 - Jupyter runs without a password, so it is only reachable from your own computer (`127.0.0.1`).
+
+## Results
+
+Tuned Random Forest, evaluated on 2,000 unseen customers:
+
+| Recall | Precision | F1 | ROC AUC |
+|---|---|---|---|
+| 0.67 | 0.58 | 0.62 | 0.862 |
+
+The model catches 275 of the 409 customers who left.
