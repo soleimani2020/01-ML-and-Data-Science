@@ -6,7 +6,7 @@ https://claude.ai/artifact/1nUc8TUP4bmuQwGdcPACzN#daddc9bd-2bbe.mc0rfr0t44v.8879
 2. Categorical Variables
 https://claude.ai/artifact/4dhsKPEV9XuZd6FQcFwgGw#86a0e9be-faa8.m121354g4w1.9738
 
-3. T_Test
+3. Statistical T_Test
 https://claude.ai/artifact/WK3h8RnjqzYRfeZekfYP6s#d6a07105-6b33
 
 
