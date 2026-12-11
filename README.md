@@ -8,7 +8,7 @@ This repository brings together my research in multiscale membrane modeling, com
 
 ## 📂 Repository Overview
 
-The repository is organized into four core areas, covering specialized molecular simulation research, scientific data analysis, machine learning fundamentals, and applied machine learning projects.
+The repository is organized into five core areas, covering specialized molecular simulation research, scientific data analysis, machine learning fundamentals, applied machine learning projects, and interview preparation.
 
 ## 🧩 Repository Categories
 
@@ -18,6 +18,7 @@ The repository is organized into four core areas, covering specialized molecular
 | **Core2** | **Data Analysis** | Python tools and scripts for analyzing molecular dynamics simulations, with a focus on membranes, proteins, water, and other biomolecular systems. |
 | **Core3** | **Deep Learning & Machine Learning Fundamentals** | Python implementations and solutions covering linear algebra, statistics, classical machine learning, and deep learning. |
 | **Core4** | **Applied Machine Learning Projects** | Practical projects covering exploratory data analysis, classification, regression, deep learning, natural language processing (NLP), computer vision, time-series forecasting, unsupervised learning, model evaluation and optimization, and scientific machine learning. |
+| **Core5** | **Interview Preparation** | Data science interview questions with model answers and runnable code, covering exploratory statistics, categorical variables, and hypothesis testing with the t-test. The topics come as Jupyter notebooks, with PDF versions for quick revision. |
 
 ---
 
@@ -65,24 +66,29 @@ Please consult the README in each project directory for its specific dependencie
     ├── core1/                         # SMARTINI3
     ├── core2/                         # Data Analysis
     ├── core3/                         # ML & Deep Learning Fundamentals
-    └── core4/
-        └── Applied_ML/
-            ├── 01_Exploratory_Data_Analysis/
-            ├── 02_Classification/
-            ├── 03_Regression/
-            ├── 04_Deep_Learning/
-            ├── 05_NLP_Text_Classification/
-            ├── 06_Computer_Vision/
-            ├── 07_Time_Series_Forecasting/
-            ├── 08_Unsupervised_Learning/
-            ├── 09_Model_Evaluation_and_Tuning/
-            └── 10_Scientific_Machine_Learning/
+    ├── core4/
+    │   └── Applied_ML/
+    │       ├── 01_Exploratory_Data_Analysis/
+    │       ├── 02_Classification/
+    │       ├── 03_Regression/
+    │       ├── 04_Deep_Learning/
+    │       ├── 05_NLP_Text_Classification/
+    │       ├── 06_Computer_Vision/
+    │       ├── 07_Time_Series_Forecasting/
+    │       ├── 08_Unsupervised_Learning/
+    │       ├── 09_Model_Evaluation_and_Tuning/
+    │       └── 10_Scientific_Machine_Learning/
+    └── core5/                         # Interview Preparation
+        └── interview/
+            ├── 01_Exploratory_Statistics      # notebook + PDF
+            ├── 02_Categorical_Variables       # notebook + PDF
+            └── 03_T_Test                      # notebook
 
 ---
 
 ## 🎯 Purpose
 
-The goal of this repository is to document and share my work across scientific research and machine learning, from specialized molecular simulation methods to general-purpose data science workflows and practical ML projects.
+The goal of this repository is to document and share my work across scientific research and machine learning, from specialized molecular simulation methods to general-purpose data science workflows, practical ML projects, and interview preparation.
 
 It also serves as a growing portfolio demonstrating how computational physics, scientific programming, and machine learning can complement one another.
 
