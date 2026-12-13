@@ -9,7 +9,7 @@ https://claude.ai/artifact/4dhsKPEV9XuZd6FQcFwgGw#86a0e9be-faa8.m121354g4w1.9738
 3. Statistical T_Test:
 https://claude.ai/artifact/WK3h8RnjqzYRfeZekfYP6s#d6a07105-6b33
 
-4. Statistical tests (Pearson, ANOVA, Chi-square): 
+4. Statistical tests (Pearson, ANOVA, Chi-square):
 https://claude.ai/artifact/JXgbp7JNZLL69peHNfWRUw#7aa29845-edb0.mwwx21a5937.5531
 
 
