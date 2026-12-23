@@ -22,7 +22,7 @@ https://claude.ai/artifact/SNdyTxRQ4JrWaufSaAQwZo#fa42a31f-fda2.mx3dzx4jnrk.1027
 
 6. Data Quality
 
-   https://claude.ai/artifact/KgqYq8QEXL4mU8RVm8eXQA#e9d6c8f5-0684.mt92aer7trh.64831
+https://claude.ai/artifact/KgqYq8QEXL4mU8RVm8eXQA#e9d6c8f5-0684.mt92aer7trh.64831
    
 
 
