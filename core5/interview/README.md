@@ -19,6 +19,10 @@ https://claude.ai/artifact/JXgbp7JNZLL69peHNfWRUw#7aa29845-edb0.mwwx21a5937.5531
 5. Hypothesis tests – t-test, Pearson, ANOVA and chi-square
 
 https://claude.ai/artifact/SNdyTxRQ4JrWaufSaAQwZo#fa42a31f-fda2.mx3dzx4jnrk.10274
+
+6. Data Quality
+
+   https://claude.ai/artifact/KgqYq8QEXL4mU8RVm8eXQA#e9d6c8f5-0684.mt92aer7trh.64831
    
 
 
