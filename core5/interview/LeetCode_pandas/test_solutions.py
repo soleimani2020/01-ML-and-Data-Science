@@ -76,3 +76,14 @@ def test_find_customers():
     })
     expected = pd.DataFrame({"Customers": ["Henry", "Max"]})
     assert_same(load("05-customers-who-never-order").find_customers(customers, orders), expected)
+
+
+def test_delete_duplicate_emails():
+    person = pd.DataFrame({
+        "id": [3, 1, 2],
+        "email": ["john@example.com", "john@example.com", "bob@example.com"],
+    })
+    expected = pd.DataFrame({"id": [1, 2], "email": ["john@example.com", "bob@example.com"]})
+    result = load("06-delete-duplicate-emails").delete_duplicate_emails(person)
+    assert result is None
+    assert_same(person, expected)
