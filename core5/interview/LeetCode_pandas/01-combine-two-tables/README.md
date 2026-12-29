@@ -6,7 +6,7 @@ Show the name, city and state of every person. People without an address must st
 
 ![Animated solution](animation.gif)
 
-[Watch the video with spoken explanation](video.mp4) (about 2 minutes)
+[Watch the video with spoken explanation](https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@21a65b03acee1a092cab546f41dc563d40c83ee1/core5/interview/LeetCode_pandas/01-combine-two-tables/video.mp4) (about 2 minutes)
 
 ## Steps
 

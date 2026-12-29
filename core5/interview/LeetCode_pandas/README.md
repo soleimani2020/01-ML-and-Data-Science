@@ -8,11 +8,11 @@ Data science interview questions from LeetCode, solved in pandas and SQL. Each o
 
 | LeetCode | Problem | Key idea | Solution | Video |
 | --- | --- | --- | --- | --- |
-| 175 | [Combine Two Tables](01-combine-two-tables/) | Left join | [Code](01-combine-two-tables/solution.py) | [Video](01-combine-two-tables/video.mp4) |
-| 178 | [Rank Scores](02-rank-scores/) | Dense ranking | [Code](02-rank-scores/solution.py) | [Video](02-rank-scores/video.mp4) |
-| 181 | [Employees Earning More Than Their Managers](03-employees-earning-more-than-managers/) | Self join | [Code](03-employees-earning-more-than-managers/solution.py) | [Video](03-employees-earning-more-than-managers/video.mp4) |
-| 182 | [Duplicate Emails](04-duplicate-emails/) | Group and count | [Code](04-duplicate-emails/solution.py) | [Video](04-duplicate-emails/video.mp4) |
-| 183 | [Customers Who Never Order](05-customers-who-never-order/) | Anti join | [Code](05-customers-who-never-order/solution.py) | [Video](05-customers-who-never-order/video.mp4) |
+| 175 | [Combine Two Tables](01-combine-two-tables/) | Left join | [Code](01-combine-two-tables/solution.py) | [▶ Watch](https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@21a65b03acee1a092cab546f41dc563d40c83ee1/core5/interview/LeetCode_pandas/01-combine-two-tables/video.mp4) |
+| 178 | [Rank Scores](02-rank-scores/) | Dense ranking | [Code](02-rank-scores/solution.py) | [▶ Watch](https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@21a65b03acee1a092cab546f41dc563d40c83ee1/core5/interview/LeetCode_pandas/02-rank-scores/video.mp4) |
+| 181 | [Employees Earning More Than Their Managers](03-employees-earning-more-than-managers/) | Self join | [Code](03-employees-earning-more-than-managers/solution.py) | [▶ Watch](https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@21a65b03acee1a092cab546f41dc563d40c83ee1/core5/interview/LeetCode_pandas/03-employees-earning-more-than-managers/video.mp4) |
+| 182 | [Duplicate Emails](04-duplicate-emails/) | Group and count | [Code](04-duplicate-emails/solution.py) | [▶ Watch](https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@21a65b03acee1a092cab546f41dc563d40c83ee1/core5/interview/LeetCode_pandas/04-duplicate-emails/video.mp4) |
+| 183 | [Customers Who Never Order](05-customers-who-never-order/) | Anti join | [Code](05-customers-who-never-order/solution.py) | [▶ Watch](https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@21a65b03acee1a092cab546f41dc563d40c83ee1/core5/interview/LeetCode_pandas/05-customers-who-never-order/video.mp4) |
 
 ## Run the solutions
 
