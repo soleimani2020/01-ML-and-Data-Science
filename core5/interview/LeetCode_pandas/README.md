@@ -22,13 +22,7 @@ Data science interview questions from LeetCode, solved in pandas and SQL. Each o
 | 596 | [Classes With at Least 5 Students](09-classes-with-at-least-5-students/) | Group, count and filter | [Code](09-classes-with-at-least-5-students/solution.py) | [▶ Watch](https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@f5d39524e10b336945b9c50e1e68f44b07043b0f/leetcode/09-classes-with-at-least-5-students.mp4) |
 | 607 | [Sales Person](13-sales-person/) | Find who did it, then exclude them | [Code](13-sales-person/solution.py) | [▶ Watch](https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@00edd2a014902df33e6ce84fecc2e2437d18f423/leetcode/13-sales-person.mp4) |
 
-## Run the solutions
 
-```bash
-pip install -r requirements.txt
-python 01-combine-two-tables/solution.py
-pytest
-```
 
 ## About
 
