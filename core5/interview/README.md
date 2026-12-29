@@ -30,4 +30,5 @@ Each problem has a tested pandas solution, a SQL version, an animation and a nar
 | 511 | [Game Play Analysis I](LeetCode_pandas/07-game-play-analysis-1/) | Group and take the minimum |
 | 577 | [Employee Bonus](LeetCode_pandas/08-employee-bonus/) | Left join and two conditions |
 | 584 | [Find Customer Referee](LeetCode_pandas/10-find-customer-referee/) | "Not equal" and empty values |
+| 586 | [Customer Placing the Largest Number of Orders](LeetCode_pandas/11-customer-with-most-orders/) | Count, then compare with the maximum |
 | 596 | [Classes With at Least 5 Students](LeetCode_pandas/09-classes-with-at-least-5-students/) | Group, count and filter |

@@ -137,3 +137,11 @@ def test_find_customer_referee():
     expected = pd.DataFrame({"name": ["Will", "Jane", "Bill", "Zack"]})
     for dtype in ("float64", "Int64"):  # empty values behave differently
         assert_same(find_customer_referee(customer.astype({"referee_id": dtype})), expected)
+
+
+def test_largest_orders():
+    largest_orders = load("11-customer-with-most-orders").largest_orders
+    orders = pd.DataFrame({"order_number": [1, 2, 3, 4], "customer_number": [1, 2, 3, 3]})
+    assert_same(largest_orders(orders), pd.DataFrame({"customer_number": [3]}))
+    tie = pd.DataFrame({"order_number": [1, 2, 3, 4, 5], "customer_number": [1, 2, 2, 3, 3]})
+    assert_same(largest_orders(tie), pd.DataFrame({"customer_number": [2, 3]}))
