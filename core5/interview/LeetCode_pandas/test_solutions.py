@@ -159,3 +159,20 @@ def test_big_countries():
         "area": [3000000, 2999999, 3000000],
     })
     assert_same(load("12-big-countries").big_countries(world), expected)
+
+
+def test_sales_person():
+    people = pd.DataFrame({
+        "sales_id": [1, 2, 3, 4, 5],
+        "name": ["John", "Amy", "Mark", "Pam", "Alex"],
+    })
+    company = pd.DataFrame({"com_id": [1, 2, 3, 4], "name": ["RED", "ORANGE", "YELLOW", "GREEN"]})
+    orders = pd.DataFrame({
+        "order_id": [1, 2, 3, 4, 5],
+        "com_id": [3, 4, 1, 1, 1],
+        "sales_id": [4, 5, 1, 4, 4],
+    })
+    sales_person = load("13-sales-person").sales_person
+    assert_same(sales_person(people, company, orders), pd.DataFrame({"name": ["Amy", "Mark", "Alex"]}))
+    # nobody sold to RED: everyone stays
+    assert_same(sales_person(people, company, orders.iloc[:2]), people[["name"]])
