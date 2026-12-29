@@ -29,3 +29,4 @@ Each problem has a tested pandas solution, a SQL version, an animation and a nar
 | 196 | [Delete Duplicate Emails](LeetCode_pandas/06-delete-duplicate-emails/) | Sort, then drop duplicates |
 | 511 | [Game Play Analysis I](LeetCode_pandas/07-game-play-analysis-1/) | Group and take the minimum |
 | 577 | [Employee Bonus](LeetCode_pandas/08-employee-bonus/) | Left join and two conditions |
+| 596 | [Classes With at Least 5 Students](LeetCode_pandas/09-classes-with-at-least-5-students/) | Group, count and filter |

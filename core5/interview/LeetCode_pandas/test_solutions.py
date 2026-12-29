@@ -114,3 +114,14 @@ def test_employee_bonus():
     bonus = pd.DataFrame({"empId": [2, 4], "bonus": [500, 2000]})
     expected = pd.DataFrame({"name": ["Brad", "John", "Dan"], "bonus": [None, None, 500.0]})
     assert_same(load("08-employee-bonus").employee_bonus(employee, bonus), expected)
+
+
+def test_find_classes():
+    courses = pd.DataFrame({
+        "student": list("ABCDEFGHI"),
+        "class": ["Math", "English", "Math", "Biology", "Math", "Computer", "Math", "Math", "Math"],
+    })
+    find_classes = load("09-classes-with-at-least-5-students").find_classes
+    expected = pd.DataFrame({"class": ["Math"]})
+    assert_same(find_classes(courses), expected)
+    assert_same(find_classes(courses.iloc[:-1]), expected)  # exactly 5 students
