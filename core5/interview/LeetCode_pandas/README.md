@@ -15,6 +15,7 @@ Data science interview questions from LeetCode, solved in pandas and SQL. Each o
 | 183 | [Customers Who Never Order](05-customers-who-never-order/) | Anti join | [Code](05-customers-who-never-order/solution.py) | [▶ Watch](https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@21a65b03acee1a092cab546f41dc563d40c83ee1/core5/interview/LeetCode_pandas/05-customers-who-never-order/video.mp4) |
 | 196 | [Delete Duplicate Emails](06-delete-duplicate-emails/) | Sort, then drop duplicates | [Code](06-delete-duplicate-emails/solution.py) | [▶ Watch](https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@fa3ce26e83a7370ecb27896ad1a67cb456a0a45e/core5/interview/LeetCode_pandas/06-delete-duplicate-emails/video.mp4) |
 | 511 | [Game Play Analysis I](07-game-play-analysis-1/) | Group and take the minimum | [Code](07-game-play-analysis-1/solution.py) | [▶ Watch](https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@193cba5ec7f8c665217df4300298df2f25dc9618/leetcode/07-game-play-analysis-1.mp4) |
+| 577 | [Employee Bonus](08-employee-bonus/) | Left join and two conditions | [Code](08-employee-bonus/solution.py) | [▶ Watch](https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@9a5e4910e1e61fbff06e1872e90bd7bbc44c2c48/leetcode/08-employee-bonus.mp4) |
 
 ## Run the solutions
 

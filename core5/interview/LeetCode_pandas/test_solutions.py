@@ -102,3 +102,15 @@ def test_game_analysis():
     assert_same(solution.game_analysis(activity), expected)
     assert_same(solution.game_analysis_transform(activity), expected)
     assert activity.shape == (5, 2)
+
+
+def test_employee_bonus():
+    employee = pd.DataFrame({
+        "empId": [3, 1, 2, 4],
+        "name": ["Brad", "John", "Dan", "Thomas"],
+        "supervisor": [None, 3, 3, 3],
+        "salary": [4000, 1000, 2000, 4000],
+    })
+    bonus = pd.DataFrame({"empId": [2, 4], "bonus": [500, 2000]})
+    expected = pd.DataFrame({"name": ["Brad", "John", "Dan"], "bonus": [None, None, 500.0]})
+    assert_same(load("08-employee-bonus").employee_bonus(employee, bonus), expected)
