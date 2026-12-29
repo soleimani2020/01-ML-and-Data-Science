@@ -2,7 +2,7 @@
 
 Data science interview questions from LeetCode, solved in pandas and SQL. Each one has a short animation of the tables and a video with a spoken explanation of the code, line by line.
 
-![Example: customers who never order](05-customers-who-never-order/animation.gif)
+
 
 ## Problems
 
