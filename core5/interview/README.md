@@ -27,3 +27,4 @@ Each problem has a tested pandas solution, a SQL version, an animation and a nar
 | 182 | [Duplicate Emails](LeetCode_pandas/04-duplicate-emails/) | Group and count |
 | 183 | [Customers Who Never Order](LeetCode_pandas/05-customers-who-never-order/) | Anti join |
 | 196 | [Delete Duplicate Emails](LeetCode_pandas/06-delete-duplicate-emails/) | Sort, then drop duplicates |
+| 511 | [Game Play Analysis I](LeetCode_pandas/07-game-play-analysis-1/) | Group and take the minimum |

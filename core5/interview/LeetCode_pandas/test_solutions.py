@@ -87,3 +87,18 @@ def test_delete_duplicate_emails():
     result = load("06-delete-duplicate-emails").delete_duplicate_emails(person)
     assert result is None
     assert_same(person, expected)
+
+
+def test_game_analysis():
+    activity = pd.DataFrame({
+        "player_id": [1, 1, 2, 3, 3],
+        "event_date": ["2016-03-01", "2016-05-02", "2017-06-25", "2016-03-02", "2018-07-03"],
+    })
+    expected = pd.DataFrame({
+        "player_id": [1, 2, 3],
+        "first_login": ["2016-03-01", "2017-06-25", "2016-03-02"],
+    })
+    solution = load("07-game-play-analysis-1")
+    assert_same(solution.game_analysis(activity), expected)
+    assert_same(solution.game_analysis_transform(activity), expected)
+    assert activity.shape == (5, 2)
