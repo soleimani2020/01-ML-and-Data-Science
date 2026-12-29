@@ -6,7 +6,7 @@ Delete the repeated emails and keep only the row with the smallest id. The origi
 
 ![Animated solution](animation.gif)
 
-[Watch the video with spoken explanation](video.mp4) (about 2 minutes)
+[Watch the video with spoken explanation](https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@fa3ce26e83a7370ecb27896ad1a67cb456a0a45e/core5/interview/LeetCode_pandas/06-delete-duplicate-emails/video.mp4) (about 2 minutes)
 
 ## Steps
 

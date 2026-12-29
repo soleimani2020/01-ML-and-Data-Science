@@ -13,7 +13,7 @@ Data science interview questions from LeetCode, solved in pandas and SQL. Each o
 | 181 | [Employees Earning More Than Their Managers](03-employees-earning-more-than-managers/) | Self join | [Code](03-employees-earning-more-than-managers/solution.py) | [▶ Watch](https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@21a65b03acee1a092cab546f41dc563d40c83ee1/core5/interview/LeetCode_pandas/03-employees-earning-more-than-managers/video.mp4) |
 | 182 | [Duplicate Emails](04-duplicate-emails/) | Group and count | [Code](04-duplicate-emails/solution.py) | [▶ Watch](https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@21a65b03acee1a092cab546f41dc563d40c83ee1/core5/interview/LeetCode_pandas/04-duplicate-emails/video.mp4) |
 | 183 | [Customers Who Never Order](05-customers-who-never-order/) | Anti join | [Code](05-customers-who-never-order/solution.py) | [▶ Watch](https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@21a65b03acee1a092cab546f41dc563d40c83ee1/core5/interview/LeetCode_pandas/05-customers-who-never-order/video.mp4) |
-| 196 | [Delete Duplicate Emails](06-delete-duplicate-emails/) | Sort, then drop duplicates | [Code](06-delete-duplicate-emails/solution.py) | [Video](06-delete-duplicate-emails/video.mp4) |
+| 196 | [Delete Duplicate Emails](06-delete-duplicate-emails/) | Sort, then drop duplicates | [Code](06-delete-duplicate-emails/solution.py) | [▶ Watch](https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@fa3ce26e83a7370ecb27896ad1a67cb456a0a45e/core5/interview/LeetCode_pandas/06-delete-duplicate-emails/video.mp4) |
 
 ## Run the solutions
 
