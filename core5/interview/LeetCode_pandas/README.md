@@ -1,0 +1,29 @@
+# LeetCode in pandas, animated
+
+Data science interview questions from LeetCode, solved in pandas and SQL. Each one has a short animation of the tables and a video with a spoken explanation of the code, line by line.
+
+![Example: customers who never order](05-customers-who-never-order/animation.gif)
+
+## Problems
+
+| LeetCode | Problem | Key idea | Solution | Video |
+| --- | --- | --- | --- | --- |
+| 175 | [Combine Two Tables](01-combine-two-tables/) | Left join | [Code](01-combine-two-tables/solution.py) | [Video](01-combine-two-tables/video.mp4) |
+| 178 | [Rank Scores](02-rank-scores/) | Dense ranking | [Code](02-rank-scores/solution.py) | [Video](02-rank-scores/video.mp4) |
+| 181 | [Employees Earning More Than Their Managers](03-employees-earning-more-than-managers/) | Self join | [Code](03-employees-earning-more-than-managers/solution.py) | [Video](03-employees-earning-more-than-managers/video.mp4) |
+| 182 | [Duplicate Emails](04-duplicate-emails/) | Group and count | [Code](04-duplicate-emails/solution.py) | [Video](04-duplicate-emails/video.mp4) |
+| 183 | [Customers Who Never Order](05-customers-who-never-order/) | Anti join | [Code](05-customers-who-never-order/solution.py) | [Video](05-customers-who-never-order/video.mp4) |
+
+## Run the solutions
+
+```bash
+pip install -r requirements.txt
+python 01-combine-two-tables/solution.py
+pytest
+```
+
+## About
+
+By [Alireza Soleimani](https://alirezasoleimani.com), physicist and data scientist. I add new problems as I practice.
+
+The problem descriptions are my own short summaries. The original problems are on [LeetCode](https://leetcode.com). The animations and the computer-generated voice were made with Python and AI assistance.

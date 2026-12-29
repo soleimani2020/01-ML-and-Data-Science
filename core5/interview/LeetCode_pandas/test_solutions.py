@@ -1,0 +1,78 @@
+"""Checks every solution against its example."""
+import importlib.util
+from pathlib import Path
+
+import pandas as pd
+
+ROOT = Path(__file__).parent
+
+
+def load(folder):
+    spec = importlib.util.spec_from_file_location(folder, ROOT / folder / "solution.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def assert_same(result, expected):
+    pd.testing.assert_frame_equal(
+        result.reset_index(drop=True), expected, check_dtype=False, check_column_type=False
+    )
+
+
+def test_combine_two_tables():
+    person = pd.DataFrame({
+        "personId": [1, 2],
+        "lastName": ["Wang", "Alice"],
+        "firstName": ["Allen", "Bob"],
+    })
+    address = pd.DataFrame({
+        "addressId": [1, 2],
+        "personId": [2, 3],
+        "city": ["New York City", "Leetcode"],
+        "state": ["New York", "California"],
+    })
+    expected = pd.DataFrame({"firstName": ["Allen", "Bob"], "lastName": ["Wang", "Alice"], "city": [None, "New York City"], "state": [None, "New York"]})
+    assert_same(load("01-combine-two-tables").combine_two_tables(person, address), expected)
+
+
+def test_order_scores():
+    scores = pd.DataFrame({
+        "id": [1, 2, 3, 4],
+        "score": [3.65, 4.00, 3.85, 4.00],
+    })
+    expected = pd.DataFrame({"score": [4.00, 4.00, 3.85, 3.65], "rank": [1, 1, 2, 3]})
+    assert_same(load("02-rank-scores").order_scores(scores), expected)
+
+
+def test_find_employees():
+    employee = pd.DataFrame({
+        "id": [1, 2, 3, 4],
+        "name": ["Joe", "Henry", "Sam", "Max"],
+        "salary": [70000, 80000, 60000, 90000],
+        "managerId": [3, 4, None, None],
+    })
+    expected = pd.DataFrame({"Employee": ["Joe"]})
+    assert_same(load("03-employees-earning-more-than-managers").find_employees(employee), expected)
+
+
+def test_duplicate_emails():
+    person = pd.DataFrame({
+        "id": [1, 2, 3, 4, 5, 6],
+        "email": ["a@b.com", "c@d.com", "a@b.com", "d@e.com", "c@d.com", "f@g.com"],
+    })
+    expected = pd.DataFrame({"Email": ["a@b.com", "c@d.com"]})
+    assert_same(load("04-duplicate-emails").duplicate_emails(person), expected)
+
+
+def test_find_customers():
+    customers = pd.DataFrame({
+        "id": [1, 2, 3, 4],
+        "name": ["Joe", "Henry", "Sam", "Max"],
+    })
+    orders = pd.DataFrame({
+        "id": [1, 2],
+        "customerId": [3, 1],
+    })
+    expected = pd.DataFrame({"Customers": ["Henry", "Max"]})
+    assert_same(load("05-customers-who-never-order").find_customers(customers, orders), expected)

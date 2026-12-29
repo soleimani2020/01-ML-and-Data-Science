@@ -18,7 +18,7 @@ The repository is organized into five core areas, covering specialized molecular
 | **Core2** | **Data Analysis** | Python tools and scripts for analyzing molecular dynamics simulations, with a focus on membranes, proteins, water, and other biomolecular systems. |
 | **Core3** | **Deep Learning & Machine Learning Fundamentals** | Python implementations and solutions covering linear algebra, statistics, classical machine learning, and deep learning. |
 | **Core4** | **Applied Machine Learning Projects** | Practical projects covering exploratory data analysis, classification, regression, deep learning, natural language processing (NLP), computer vision, time-series forecasting, unsupervised learning, model evaluation and optimization, and scientific machine learning. |
-| **Core5** | **Interview Preparation** | Data science interview questions with model answers and runnable code, covering exploratory statistics, categorical variables, and hypothesis testing with the t-test. The topics come as Jupyter notebooks, with PDF versions for quick revision. |
+| **Core5** | **Interview Preparation** | Data science interview questions with model answers and runnable code, covering exploratory statistics, categorical variables, and statistical tests. The topics come as Jupyter notebooks, with PDF versions for quick revision. Also includes [LeetCode problems in pandas and SQL](core5/interview/LeetCode_pandas/), each with an animation and a narrated video. |
 
 ---
 
@@ -35,7 +35,7 @@ The repository is organized into five core areas, covering specialized molecular
 
 ## 🛠️ Technologies
 
-- **Programming:** Python, C++
+- **Programming:** Python, C++, SQL
 - **Scientific Computing:** NumPy, SciPy, pandas, Matplotlib
 - **Machine Learning:** scikit-learn
 - **Deep Learning:** TensorFlow / Keras
@@ -82,7 +82,9 @@ Please consult the README in each project directory for its specific dependencie
         └── interview/
             ├── 01_Exploratory_Statistics      # notebook + PDF
             ├── 02_Categorical_Variables       # notebook + PDF
-            └── 03_T_Test                      # notebook
+            ├── 03_T_Test                      # notebook + PDF
+            ├── 04_Statistical_tests           # notebook + PDF
+            └── LeetCode_pandas/               # pandas + SQL solutions, animations, videos
 
 ---
 

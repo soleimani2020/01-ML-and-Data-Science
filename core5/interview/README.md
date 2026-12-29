@@ -1,28 +1,28 @@
 # Interview Preparation
 
-1. Exploratory Statistics:
-   
-https://claude.ai/artifact/1nUc8TUP4bmuQwGdcPACzN#daddc9bd-2bbe.mc0rfr0t44v.8879
+Data science interview questions in two parts: **statistics and data analysis** (concepts with model answers) and **coding** (LeetCode problems in pandas and SQL).
 
-2. Categorical Variables:
-   
-https://claude.ai/artifact/4dhsKPEV9XuZd6FQcFwgGw#86a0e9be-faa8.m121354g4w1.9738
+## 1. Statistics and Data Analysis
 
-3. Statistical T_Test:
- 
-https://claude.ai/artifact/WK3h8RnjqzYRfeZekfYP6s#d6a07105-6b33
+| Topic | Notebook | PDF | Online version |
+| --- | --- | --- | --- |
+| Exploratory Statistics | [Notebook](01_Exploratory_statistics_heart.ipynb) | [PDF](01_Exploratory_Statistics_50_Interview_Questions.pdf) | [Read online](https://claude.ai/artifact/1nUc8TUP4bmuQwGdcPACzN#daddc9bd-2bbe.mc0rfr0t44v.8879) |
+| Categorical Variables | [Notebook](02_Categorical_Variables_50_Interview_Questions.ipynb) | [PDF](02_Categorical_Variables_50_Interview_Questions.pdf) | [Read online](https://claude.ai/artifact/4dhsKPEV9XuZd6FQcFwgGw#86a0e9be-faa8.m121354g4w1.9738) |
+| T-Test | [Notebook](03_T_Test.ipynb) | [PDF](03_T_Test.pdf) | [Read online](https://claude.ai/artifact/WK3h8RnjqzYRfeZekfYP6s#d6a07105-6b33) |
+| Statistical Tests (Pearson, ANOVA, Chi-square) | [Notebook](04_Statistical_tests.ipynb) | [PDF](04_Statistical_tests.pdf) | [Read online](https://claude.ai/artifact/JXgbp7JNZLL69peHNfWRUw#7aa29845-edb0.mwwx21a5937.5531) |
+| Hypothesis Tests (t-test, Pearson, ANOVA, Chi-square) | – | – | [Read online](https://claude.ai/artifact/SNdyTxRQ4JrWaufSaAQwZo#fa42a31f-fda2.mx3dzx4jnrk.10274) |
+| Data Quality | – | – | [Read online](https://claude.ai/artifact/KgqYq8QEXL4mU8RVm8eXQA#e9d6c8f5-0684.mt92aer7trh.64831) |
 
-4. Statistical tests (Pearson, ANOVA, Chi-square):
- 
-https://claude.ai/artifact/JXgbp7JNZLL69peHNfWRUw#7aa29845-edb0.mwwx21a5937.5531
+## 2. Coding: LeetCode in pandas and SQL
 
-5. Hypothesis tests – t-test, Pearson, ANOVA and chi-square
+Each problem has a tested pandas solution, a SQL version, an animation and a narrated video. [Open the folder](LeetCode_pandas/)
 
-https://claude.ai/artifact/SNdyTxRQ4JrWaufSaAQwZo#fa42a31f-fda2.mx3dzx4jnrk.10274
+![Example: customers who never order](LeetCode_pandas/05-customers-who-never-order/animation.gif)
 
-6. Data Quality
-
-https://claude.ai/artifact/KgqYq8QEXL4mU8RVm8eXQA#e9d6c8f5-0684.mt92aer7trh.64831
-   
-
-
+| LeetCode | Problem | Key idea |
+| --- | --- | --- |
+| 175 | [Combine Two Tables](LeetCode_pandas/01-combine-two-tables/) | Left join |
+| 178 | [Rank Scores](LeetCode_pandas/02-rank-scores/) | Dense ranking |
+| 181 | [Employees Earning More Than Their Managers](LeetCode_pandas/03-employees-earning-more-than-managers/) | Self join |
+| 182 | [Duplicate Emails](LeetCode_pandas/04-duplicate-emails/) | Group and count |
+| 183 | [Customers Who Never Order](LeetCode_pandas/05-customers-who-never-order/) | Anti join |
