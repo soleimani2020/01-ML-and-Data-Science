@@ -125,3 +125,15 @@ def test_find_classes():
     expected = pd.DataFrame({"class": ["Math"]})
     assert_same(find_classes(courses), expected)
     assert_same(find_classes(courses.iloc[:-1]), expected)  # exactly 5 students
+
+
+def test_find_customer_referee():
+    customer = pd.DataFrame({
+        "id": [1, 2, 3, 4, 5, 6],
+        "name": ["Will", "Jane", "Alex", "Bill", "Zack", "Mark"],
+        "referee_id": [None, None, 2, None, 1, 2],
+    })
+    find_customer_referee = load("10-find-customer-referee").find_customer_referee
+    expected = pd.DataFrame({"name": ["Will", "Jane", "Bill", "Zack"]})
+    for dtype in ("float64", "Int64"):  # empty values behave differently
+        assert_same(find_customer_referee(customer.astype({"referee_id": dtype})), expected)
