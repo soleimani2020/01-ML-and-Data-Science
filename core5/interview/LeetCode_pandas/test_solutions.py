@@ -145,3 +145,17 @@ def test_largest_orders():
     assert_same(largest_orders(orders), pd.DataFrame({"customer_number": [3]}))
     tie = pd.DataFrame({"order_number": [1, 2, 3, 4, 5], "customer_number": [1, 2, 2, 3, 3]})
     assert_same(largest_orders(tie), pd.DataFrame({"customer_number": [2, 3]}))
+
+
+def test_big_countries():
+    world = pd.DataFrame({
+        "name": ["Neither", "Only area", "Only population", "Both"],
+        "area": [2999999, 3000000, 2999999, 3000000],
+        "population": [24999999, 24999999, 25000000, 25000000],
+    })
+    expected = pd.DataFrame({
+        "name": ["Only area", "Only population", "Both"],
+        "population": [24999999, 25000000, 25000000],
+        "area": [3000000, 2999999, 3000000],
+    })
+    assert_same(load("12-big-countries").big_countries(world), expected)
