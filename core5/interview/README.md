@@ -35,3 +35,4 @@ Each problem has a tested pandas solution, a SQL version, an animation and a nar
 | 596 | [Classes With at Least 5 Students](LeetCode_pandas/09-classes-with-at-least-5-students/) | Group, count and filter |
 | 607 | [Sales Person](LeetCode_pandas/13-sales-person/) | Find who did it, then exclude them |
 | 610 | [Triangle Judgement](LeetCode_pandas/14-triangle-judgement/) | Three conditions and `np.where` |
+| 619 | [Biggest Single Number](LeetCode_pandas/15-biggest-single-number/) | Count, keep the ones, take the maximum |

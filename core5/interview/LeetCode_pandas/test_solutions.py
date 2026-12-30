@@ -182,3 +182,12 @@ def test_triangle_judgement():
     sides = pd.DataFrame({"x": [13, 10, 1, 5], "y": [15, 20, 2, 1], "z": [30, 15, 3, 1]})
     expected = sides.assign(triangle=["No", "Yes", "No", "No"])  # 1 + 2 = 3 is not a triangle
     assert_same(load("14-triangle-judgement").triangle_judgement(sides.copy()), expected)
+
+
+def test_biggest_single_number():
+    biggest_single_number = load("15-biggest-single-number").biggest_single_number
+    numbers = pd.DataFrame({"num": [8, 8, 3, 3, 1, 4, 5, 6]})
+    assert_same(biggest_single_number(numbers), pd.DataFrame({"num": [6]}))
+    no_single = biggest_single_number(pd.DataFrame({"num": [8, 8, 7, 7, 3, 3, 3]}))
+    assert no_single.shape == (1, 1)
+    assert no_single["num"].isna().all()
