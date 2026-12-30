@@ -36,3 +36,4 @@ Each problem has a tested pandas solution, a SQL version, an animation and a nar
 | 607 | [Sales Person](LeetCode_pandas/13-sales-person/) | Find who did it, then exclude them |
 | 610 | [Triangle Judgement](LeetCode_pandas/14-triangle-judgement/) | Three conditions and `np.where` |
 | 619 | [Biggest Single Number](LeetCode_pandas/15-biggest-single-number/) | Count, keep the ones, take the maximum |
+| 620 | [Not Boring Movies](LeetCode_pandas/16-not-boring-movies/) | Odd numbers, "not equal" and sorting |

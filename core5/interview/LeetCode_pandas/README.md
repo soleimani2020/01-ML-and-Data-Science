@@ -23,6 +23,7 @@ Data science interview questions from LeetCode, solved in pandas and SQL. Each o
 | 607 | [Sales Person](13-sales-person/) | Find who did it, then exclude them | [Code](13-sales-person/solution.py) | [▶ Watch](https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@00edd2a014902df33e6ce84fecc2e2437d18f423/leetcode/13-sales-person.mp4) |
 | 610 | [Triangle Judgement](14-triangle-judgement/) | Three conditions and `np.where` | [Code](14-triangle-judgement/solution.py) | [▶ Watch](https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@25d3aa7d051ab3491636d28aa287551b6895c576/leetcode/14-triangle-judgement.mp4) |
 | 619 | [Biggest Single Number](15-biggest-single-number/) | Count, keep the ones, take the maximum | [Code](15-biggest-single-number/solution.py) | [▶ Watch](https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@d7be82d851edca562e02aaeecc2c6248b4919ed0/leetcode/15-biggest-single-number.mp4) |
+| 620 | [Not Boring Movies](16-not-boring-movies/) | Odd numbers, "not equal" and sorting | [Code](16-not-boring-movies/solution.py) | [▶ Watch](https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@be75427988710fb79d3c2c599fb78f5505a41490/leetcode/16-not-boring-movies.mp4) |
 
 
 
