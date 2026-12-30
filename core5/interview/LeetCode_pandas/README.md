@@ -21,6 +21,7 @@ Data science interview questions from LeetCode, solved in pandas and SQL. Each o
 | 595 | [Big Countries](12-big-countries/) | Two conditions with "or" | [Code](12-big-countries/solution.py) | [▶ Watch](https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@5ab58c34d67da454d070c2eb47a3ddcb077885c9/leetcode/12-big-countries.mp4) |
 | 596 | [Classes With at Least 5 Students](09-classes-with-at-least-5-students/) | Group, count and filter | [Code](09-classes-with-at-least-5-students/solution.py) | [▶ Watch](https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@f5d39524e10b336945b9c50e1e68f44b07043b0f/leetcode/09-classes-with-at-least-5-students.mp4) |
 | 607 | [Sales Person](13-sales-person/) | Find who did it, then exclude them | [Code](13-sales-person/solution.py) | [▶ Watch](https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@00edd2a014902df33e6ce84fecc2e2437d18f423/leetcode/13-sales-person.mp4) |
+| 610 | [Triangle Judgement](14-triangle-judgement/) | Three conditions and `np.where` | [Code](14-triangle-judgement/solution.py) | [▶ Watch](https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@25d3aa7d051ab3491636d28aa287551b6895c576/leetcode/14-triangle-judgement.mp4) |
 
 
 

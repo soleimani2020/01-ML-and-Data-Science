@@ -176,3 +176,9 @@ def test_sales_person():
     assert_same(sales_person(people, company, orders), pd.DataFrame({"name": ["Amy", "Mark", "Alex"]}))
     # nobody sold to RED: everyone stays
     assert_same(sales_person(people, company, orders.iloc[:2]), people[["name"]])
+
+
+def test_triangle_judgement():
+    sides = pd.DataFrame({"x": [13, 10, 1, 5], "y": [15, 20, 2, 1], "z": [30, 15, 3, 1]})
+    expected = sides.assign(triangle=["No", "Yes", "No", "No"])  # 1 + 2 = 3 is not a triangle
+    assert_same(load("14-triangle-judgement").triangle_judgement(sides.copy()), expected)
