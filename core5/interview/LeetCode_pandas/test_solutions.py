@@ -207,3 +207,13 @@ def test_not_boring_movies():
         "rating": [9.1, 8.9],
     })
     assert_same(load("16-not-boring-movies").not_boring_movies(cinema), expected)
+
+
+def test_second_highest_salary():
+    second_highest_salary = load("17-second-highest-salary").second_highest_salary
+    employee = pd.DataFrame({"id": [1, 2, 3, 4], "salary": [100, 300, 200, 300]})
+    assert_same(second_highest_salary(employee), pd.DataFrame({"SecondHighestSalary": [200]}))
+    for salaries in ([100], [100, 100]):  # no second salary
+        result = second_highest_salary(pd.DataFrame({"id": range(len(salaries)), "salary": salaries}))
+        assert result.shape == (1, 1)
+        assert result["SecondHighestSalary"].isna().all()
