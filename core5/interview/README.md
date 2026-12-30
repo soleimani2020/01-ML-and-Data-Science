@@ -24,6 +24,7 @@ Each problem has a tested pandas solution, a SQL version, an animation and a nar
 | 175 | [Combine Two Tables](LeetCode_pandas/01-combine-two-tables/) | Left join |
 | 176 | [Second Highest Salary](LeetCode_pandas/17-second-highest-salary/) | Remove duplicates, sort, take position 1 |
 | 178 | [Rank Scores](LeetCode_pandas/02-rank-scores/) | Dense ranking |
+| 180 | [Consecutive Numbers](LeetCode_pandas/18-consecutive-numbers/) | Compare rows with `shift` |
 | 181 | [Employees Earning More Than Their Managers](LeetCode_pandas/03-employees-earning-more-than-managers/) | Self join |
 | 182 | [Duplicate Emails](LeetCode_pandas/04-duplicate-emails/) | Group and count |
 | 183 | [Customers Who Never Order](LeetCode_pandas/05-customers-who-never-order/) | Anti join |

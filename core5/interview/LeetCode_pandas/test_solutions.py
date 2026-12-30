@@ -217,3 +217,14 @@ def test_second_highest_salary():
         result = second_highest_salary(pd.DataFrame({"id": range(len(salaries)), "salary": salaries}))
         assert result.shape == (1, 1)
         assert result["SecondHighestSalary"].isna().all()
+
+
+def test_consecutive_numbers():
+    consecutive_numbers = load("18-consecutive-numbers").consecutive_numbers
+    for numbers, expected in (
+        ([1, 1, 1, 1, 2, 1, 2], [1]),
+        ([1, 1, 1, 2, 2, 2], [1, 2]),
+        ([1, 1, 2, 1], []),
+    ):
+        logs = pd.DataFrame({"id": range(1, len(numbers) + 1), "num": numbers})
+        assert consecutive_numbers(logs)["ConsecutiveNums"].tolist() == expected
