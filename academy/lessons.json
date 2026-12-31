@@ -1,0 +1,456 @@
+{
+  "tracks": [
+    "Data Science",
+    "Machine Learning",
+    "Software Development",
+    "Simulation",
+    "Numerical Methods"
+  ],
+  "lessons": [
+    {
+      "id": "leetcode-175-combine-two-tables",
+      "track": "Data Science",
+      "series": "pandas & SQL Interviews",
+      "title": "Combine Two Tables",
+      "label": "LeetCode 175",
+      "level": "Easy",
+      "minutes": 2,
+      "summary": "Show the name, city and state of every person. People without an address must stay in the result.",
+      "key_idea": "Left join",
+      "steps": [
+        "`merge` with `how=\"left\"` keeps every person, even without an address.",
+        "Two brackets select the four columns and return a DataFrame."
+      ],
+      "remember": "\"Every person\" in the question is the signal for a left join.",
+      "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@21a65b03acee1a092cab546f41dc563d40c83ee1/core5/interview/LeetCode_pandas/01-combine-two-tables/video.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-175-combine-two-tables.jpg",
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/01-combine-two-tables"
+    },
+    {
+      "id": "leetcode-176-second-highest-salary",
+      "track": "Data Science",
+      "series": "pandas & SQL Interviews",
+      "title": "Second Highest Salary",
+      "label": "LeetCode 176",
+      "level": "Medium",
+      "minutes": 2,
+      "summary": "Find the second highest different salary. If there is none, return an empty value.",
+      "key_idea": "Remove duplicates, sort, take position 1",
+      "steps": [
+        "`drop_duplicates` keeps every salary only once.",
+        "`sort_values` with `ascending=False` puts the highest salary first.",
+        "`iloc[1]` takes the second one, because Python counts from 0.",
+        "If there are fewer than two different salaries, return `None`."
+      ],
+      "remember": "Without `drop_duplicates`, the second place can be the highest salary again.",
+      "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@58a1e30ed0636eb96b4b3ce794be7a3f580ce641/leetcode/17-second-highest-salary.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-176-second-highest-salary.jpg",
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/17-second-highest-salary"
+    },
+    {
+      "id": "leetcode-178-rank-scores",
+      "track": "Data Science",
+      "series": "pandas & SQL Interviews",
+      "title": "Rank Scores",
+      "label": "LeetCode 178",
+      "level": "Easy",
+      "minutes": 2,
+      "summary": "Rank the scores from high to low. Equal scores share a rank, and there are no gaps between ranks.",
+      "key_idea": "Dense ranking",
+      "steps": [
+        "`sort_values` puts the highest score first.",
+        "`rank(method=\"dense\")` gives equal scores the same rank, without gaps.",
+        "Two brackets select `score` and `rank`."
+      ],
+      "remember": "`dense` gives 1, 1, 2. `min` gives 1, 1, 3. `first` gives 1, 2, 3.",
+      "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@21a65b03acee1a092cab546f41dc563d40c83ee1/core5/interview/LeetCode_pandas/02-rank-scores/video.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-178-rank-scores.jpg",
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/02-rank-scores"
+    },
+    {
+      "id": "leetcode-180-consecutive-numbers",
+      "track": "Data Science",
+      "series": "pandas & SQL Interviews",
+      "title": "Consecutive Numbers",
+      "label": "LeetCode 180",
+      "level": "Medium",
+      "minutes": 2,
+      "summary": "Find all numbers that appear at least three times in a row.",
+      "key_idea": "Compare rows with `shift`",
+      "steps": [
+        "`shift(1)` shows the number one row above, and `shift(2)` the number two rows above.",
+        "If all three numbers are equal, the number appears three times in a row. `&` means both conditions must be true.",
+        "`drop_duplicates` keeps each number only once.",
+        "`rename` gives the column the requested name."
+      ],
+      "remember": "`shift` uses the order of the rows. If the table is not sorted by `id`, sort it first. `shift` in pandas is `LAG` in SQL.",
+      "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@94e2e107107299d8bed49fab004412a6b812f830/leetcode/18-consecutive-numbers.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-180-consecutive-numbers.jpg",
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/18-consecutive-numbers"
+    },
+    {
+      "id": "leetcode-181-employees-earning-more-than-managers",
+      "track": "Data Science",
+      "series": "pandas & SQL Interviews",
+      "title": "Employees Earning More Than Their Managers",
+      "label": "LeetCode 181",
+      "level": "Easy",
+      "minutes": 2,
+      "summary": "Find all employees who earn more than their own manager. Managers are in the same table.",
+      "key_idea": "Self join",
+      "steps": [
+        "`merge` joins the table with itself. `_x` is the employee, `_y` is the manager.",
+        "`loc` keeps the rows where the employee earns more.",
+        "`rename` gives the column the requested name."
+      ],
+      "remember": "People without a manager have no match, so the inner join drops them.",
+      "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@21a65b03acee1a092cab546f41dc563d40c83ee1/core5/interview/LeetCode_pandas/03-employees-earning-more-than-managers/video.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-181-employees-earning-more-than-managers.jpg",
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/03-employees-earning-more-than-managers"
+    },
+    {
+      "id": "leetcode-182-duplicate-emails",
+      "track": "Data Science",
+      "series": "pandas & SQL Interviews",
+      "title": "Duplicate Emails",
+      "label": "LeetCode 182",
+      "level": "Easy",
+      "minutes": 2,
+      "summary": "Find every email address that appears more than once.",
+      "key_idea": "Group and count",
+      "steps": [
+        "`groupby` and `size` count the rows for each email.",
+        "`loc` keeps the emails with a count above 1.",
+        "`rename` gives the column the requested name."
+      ],
+      "remember": "In SQL, `HAVING` filters after grouping, `WHERE` filters before.",
+      "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@21a65b03acee1a092cab546f41dc563d40c83ee1/core5/interview/LeetCode_pandas/04-duplicate-emails/video.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-182-duplicate-emails.jpg",
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/04-duplicate-emails"
+    },
+    {
+      "id": "leetcode-183-customers-who-never-order",
+      "track": "Data Science",
+      "series": "pandas & SQL Interviews",
+      "title": "Customers Who Never Order",
+      "label": "LeetCode 183",
+      "level": "Easy",
+      "minutes": 2,
+      "summary": "Find all customers who have never placed an order.",
+      "key_idea": "Anti join",
+      "steps": [
+        "`merge` with `how=\"left\"` keeps every customer.",
+        "`isna` finds the customers without an order.",
+        "`rename` gives the column the requested name."
+      ],
+      "remember": "\"Never\" in the question is the signal for a left join followed by `isna()`.",
+      "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@21a65b03acee1a092cab546f41dc563d40c83ee1/core5/interview/LeetCode_pandas/05-customers-who-never-order/video.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-183-customers-who-never-order.jpg",
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/05-customers-who-never-order"
+    },
+    {
+      "id": "leetcode-184-department-highest-salary",
+      "track": "Data Science",
+      "series": "pandas & SQL Interviews",
+      "title": "Department Highest Salary",
+      "label": "LeetCode 184",
+      "level": "Medium",
+      "minutes": 2,
+      "summary": "Find the employees with the highest salary in each department. If several people share the first place, show all of them.",
+      "key_idea": "Rank inside each group",
+      "steps": [
+        "`groupby` and `rank` give every department its own ranking. With `ascending=False`, the highest salary gets rank 1.",
+        "`merge` adds the department names.",
+        "`sal_rank == 1` keeps everyone in first place.",
+        "Rename the columns and select the three that the task wants."
+      ],
+      "remember": "`method=\"min\"` gives equal salaries the same rank, so nobody in first place is lost. `groupby` with `rank` in pandas is `RANK() OVER (PARTITION BY ...)` in SQL.",
+      "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@fb1b113714844cbc29002acbf06b6e3f8144d409/leetcode/19-department-highest-salary.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-184-department-highest-salary.jpg",
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/19-department-highest-salary"
+    },
+    {
+      "id": "leetcode-196-delete-duplicate-emails",
+      "track": "Data Science",
+      "series": "pandas & SQL Interviews",
+      "title": "Delete Duplicate Emails",
+      "label": "LeetCode 196",
+      "level": "Easy",
+      "minutes": 2,
+      "summary": "Delete the repeated emails and keep only the row with the smallest id. The original table must be changed in place.",
+      "key_idea": "Sort, then drop duplicates",
+      "steps": [
+        "`sort_values` puts the smallest id first.",
+        "`drop_duplicates` with `subset=\"email\"` compares only the emails, and `keep=\"first\"` keeps the first row of each one."
+      ],
+      "remember": "\"Modify in place\" means `inplace=True`, no `person =` in front, and no `return`.",
+      "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@fa3ce26e83a7370ecb27896ad1a67cb456a0a45e/core5/interview/LeetCode_pandas/06-delete-duplicate-emails/video.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-196-delete-duplicate-emails.jpg",
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/06-delete-duplicate-emails"
+    },
+    {
+      "id": "leetcode-511-game-play-analysis-1",
+      "track": "Data Science",
+      "series": "pandas & SQL Interviews",
+      "title": "Game Play Analysis I",
+      "label": "LeetCode 511",
+      "level": "Easy",
+      "minutes": 2,
+      "summary": "Find the date of the first login for each player.",
+      "key_idea": "Group and take the minimum",
+      "steps": [
+        "`groupby` makes one group per player.",
+        "`min` takes the smallest date in each group, which is the first login.",
+        "`reset_index` makes a normal table again and names the new column."
+      ],
+      "remember": "`min()` gives one row per group. `transform(\"min\")` keeps all rows.",
+      "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@193cba5ec7f8c665217df4300298df2f25dc9618/leetcode/07-game-play-analysis-1.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-511-game-play-analysis-1.jpg",
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/07-game-play-analysis-1"
+    },
+    {
+      "id": "leetcode-570-managers-with-5-direct-reports",
+      "track": "Data Science",
+      "series": "pandas & SQL Interviews",
+      "title": "Managers with at Least 5 Direct Reports",
+      "label": "LeetCode 570",
+      "level": "Medium",
+      "minutes": 2,
+      "summary": "Find the names of all managers who have five or more people reporting to them. Managers are in the same table as the employees.",
+      "key_idea": "Group, count and merge back",
+      "steps": [
+        "`groupby` and `size` count the people of each manager. Employees without a manager are left out.",
+        "`loc` keeps the managers with a count of 5 or more.",
+        "`merge` finds the row of the manager. The manager's number is an `id` in the employee table.",
+        "Two brackets select the `name` column."
+      ],
+      "remember": "Merge `id` with `managerId`. If you merge `managerId` with `managerId`, you get the five employees and not their manager.",
+      "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@f9ee398b87058b804f7a355262edb025e65a1fe5/leetcode/20-managers-with-5-direct-reports.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-570-managers-with-5-direct-reports.jpg",
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/20-managers-with-5-direct-reports"
+    },
+    {
+      "id": "leetcode-577-employee-bonus",
+      "track": "Data Science",
+      "series": "pandas & SQL Interviews",
+      "title": "Employee Bonus",
+      "label": "LeetCode 577",
+      "level": "Easy",
+      "minutes": 2,
+      "summary": "Show the name and bonus of every employee with a bonus below 1000. Employees without a bonus count too.",
+      "key_idea": "Left join and two conditions",
+      "steps": [
+        "`merge` with `how=\"left\"` keeps every employee, even without a bonus.",
+        "`loc` keeps the rows where the bonus is below 1000 or empty. `|` means \"or\", and each condition needs its own brackets.",
+        "Two brackets select `name` and `bonus`."
+      ],
+      "remember": "`NaN < 1000` is `False`, so you need `isna()` to keep employees without a bonus.",
+      "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@9a5e4910e1e61fbff06e1872e90bd7bbc44c2c48/leetcode/08-employee-bonus.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-577-employee-bonus.jpg",
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/08-employee-bonus"
+    },
+    {
+      "id": "leetcode-584-find-customer-referee",
+      "track": "Data Science",
+      "series": "pandas & SQL Interviews",
+      "title": "Find Customer Referee",
+      "label": "LeetCode 584",
+      "level": "Easy",
+      "minutes": 2,
+      "summary": "Find the names of all customers who were not referred by the customer with id 2. Customers without a referee count too.",
+      "key_idea": "\"Not equal\" and empty values",
+      "steps": [
+        "`!= 2` finds the customers with a different referee.",
+        "`isna` finds the customers without a referee. `|` means \"or\", and each condition needs its own brackets.",
+        "Two brackets select the `name` column."
+      ],
+      "remember": "In SQL, and in pandas with the type `Int64`, an empty value compared with 2 is \"unknown\", so the row is lost. With `float64`, `NaN != 2` is `True`. With `isna()`, the code is right in both cases.",
+      "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@108a50f6206d04f4840f7097e3442f6b60082cf2/leetcode/10-find-customer-referee.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-584-find-customer-referee.jpg",
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/10-find-customer-referee"
+    },
+    {
+      "id": "leetcode-586-customer-with-most-orders",
+      "track": "Data Science",
+      "series": "pandas & SQL Interviews",
+      "title": "Customer Placing the Largest Number of Orders",
+      "label": "LeetCode 586",
+      "level": "Easy",
+      "minutes": 2,
+      "summary": "Find the customer who placed the most orders.",
+      "key_idea": "Count, then compare with the maximum",
+      "steps": [
+        "`groupby` and `size` count the orders of each customer.",
+        "`reset_index` makes a normal table again and names the new column.",
+        "`max` finds the largest count.",
+        "`loc` keeps the rows with this count, and two brackets select `customer_number`."
+      ],
+      "remember": "`== max_count` keeps every winner if there is a tie. Sorting and taking the first row keeps only one.",
+      "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@d153303f70c08e757cfaf1c611231a3d68627564/leetcode/11-customer-with-most-orders.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-586-customer-with-most-orders.jpg",
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/11-customer-with-most-orders"
+    },
+    {
+      "id": "leetcode-595-big-countries",
+      "track": "Data Science",
+      "series": "pandas & SQL Interviews",
+      "title": "Big Countries",
+      "label": "LeetCode 595",
+      "level": "Easy",
+      "minutes": 2,
+      "summary": "Find all countries with an area of at least 3 million km² or a population of at least 25 million.",
+      "key_idea": "Two conditions with \"or\"",
+      "steps": [
+        "`>=` checks \"at least\" for the area and for the population.",
+        "`|` means \"or\", so one true condition is enough. Each condition needs its own brackets.",
+        "Two brackets select the columns in the order that the task wants."
+      ],
+      "remember": "Use `|` for \"or\" and `&` for \"and\".",
+      "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@5ab58c34d67da454d070c2eb47a3ddcb077885c9/leetcode/12-big-countries.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-595-big-countries.jpg",
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/12-big-countries"
+    },
+    {
+      "id": "leetcode-596-classes-with-at-least-5-students",
+      "track": "Data Science",
+      "series": "pandas & SQL Interviews",
+      "title": "Classes With at Least 5 Students",
+      "label": "LeetCode 596",
+      "level": "Easy",
+      "minutes": 2,
+      "summary": "Find all classes that have five or more students.",
+      "key_idea": "Group, count and filter",
+      "steps": [
+        "`groupby` and `size` count the students in each class.",
+        "`reset_index` makes a normal table again and names the new column.",
+        "`loc` keeps the classes with a count of 5 or more.",
+        "Two brackets select the `class` column."
+      ],
+      "remember": "\"At least 5\" means `>= 5`. With `> 5`, a class with exactly five students is lost.",
+      "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@f5d39524e10b336945b9c50e1e68f44b07043b0f/leetcode/09-classes-with-at-least-5-students.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-596-classes-with-at-least-5-students.jpg",
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/09-classes-with-at-least-5-students"
+    },
+    {
+      "id": "leetcode-607-sales-person",
+      "track": "Data Science",
+      "series": "pandas & SQL Interviews",
+      "title": "Sales Person",
+      "label": "LeetCode 607",
+      "level": "Easy",
+      "minutes": 2,
+      "summary": "Find the names of all salespeople who never sold anything to the company \"RED\".",
+      "key_idea": "Find who did it, then exclude them",
+      "steps": [
+        "`loc` finds the company RED.",
+        "`merge` with an inner join keeps only the orders of RED.",
+        "`unique` lists the ids of the people who sold to RED.",
+        "`~` and `isin` keep everyone who is not in this list.",
+        "Two brackets select the `name` column."
+      ],
+      "remember": "Keeping the orders that are not from RED is wrong. Pam sold to YELLOW and to RED, so she would stay in the result.",
+      "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@00edd2a014902df33e6ce84fecc2e2437d18f423/leetcode/13-sales-person.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-607-sales-person.jpg",
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/13-sales-person"
+    },
+    {
+      "id": "leetcode-610-triangle-judgement",
+      "track": "Data Science",
+      "series": "pandas & SQL Interviews",
+      "title": "Triangle Judgement",
+      "label": "LeetCode 610",
+      "level": "Easy",
+      "minutes": 2,
+      "summary": "Each row has three side lengths. Decide for every row whether they can form a triangle.",
+      "key_idea": "Three conditions and `np.where`",
+      "steps": [
+        "Two sides together must be longer than the third side. Check this for all three pairs.",
+        "`&` means \"and\", so all three conditions must be true. Each condition needs its own brackets.",
+        "`np.where` writes \"Yes\" or \"No\" in a new column."
+      ],
+      "remember": "`np.where(condition, value if True, value if False)` is the pandas version of `CASE WHEN` in SQL.",
+      "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@25d3aa7d051ab3491636d28aa287551b6895c576/leetcode/14-triangle-judgement.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-610-triangle-judgement.jpg",
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/14-triangle-judgement"
+    },
+    {
+      "id": "leetcode-619-biggest-single-number",
+      "track": "Data Science",
+      "series": "pandas & SQL Interviews",
+      "title": "Biggest Single Number",
+      "label": "LeetCode 619",
+      "level": "Easy",
+      "minutes": 2,
+      "summary": "A single number appears only once in the table. Find the largest single number. If there is none, return an empty value.",
+      "key_idea": "Count, keep the ones, take the maximum",
+      "steps": [
+        "`value_counts` counts how often each number appears.",
+        "`freq == 1` keeps the single numbers.",
+        "`max` finds the largest one.",
+        "If nothing is left, return one row with `None`."
+      ],
+      "remember": "Always check what happens when the filter leaves no rows.",
+      "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@d7be82d851edca562e02aaeecc2c6248b4919ed0/leetcode/15-biggest-single-number.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-619-biggest-single-number.jpg",
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/15-biggest-single-number"
+    },
+    {
+      "id": "leetcode-620-not-boring-movies",
+      "track": "Data Science",
+      "series": "pandas & SQL Interviews",
+      "title": "Not Boring Movies",
+      "label": "LeetCode 620",
+      "level": "Easy",
+      "minutes": 2,
+      "summary": "Find all movies with an odd id and a description that is not \"boring\". Show the best rating first.",
+      "key_idea": "Odd numbers, \"not equal\" and sorting",
+      "steps": [
+        "`id % 2 == 1` finds the odd ids. `%` gives the rest after dividing.",
+        "`!= \"boring\"` removes the boring movies. `&` means \"and\", and each condition needs its own brackets.",
+        "`sort_values` with `ascending=False` puts the best rating first."
+      ],
+      "remember": "`% 2 == 1` means odd, `% 2 == 0` means even.",
+      "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@be75427988710fb79d3c2c599fb78f5505a41490/leetcode/16-not-boring-movies.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-620-not-boring-movies.jpg",
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/16-not-boring-movies"
+    },
+    {
+      "id": "kfold-vs-stratified-kfold",
+      "track": "Machine Learning",
+      "series": "Model Evaluation & Tuning",
+      "title": "K-Fold vs Stratified K-Fold",
+      "label": "",
+      "level": "Easy",
+      "minutes": 1,
+      "summary": "See how the two methods split the same data into folds, and what happens when one class is rare.",
+      "key_idea": "Keep the class balance in every fold",
+      "steps": [
+        "K-fold splits the data into equal parts.",
+        "Stratified k-fold also keeps the share of each class in every part."
+      ],
+      "remember": "For classification with unbalanced classes, use stratified k-fold.",
+      "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@61b1db8cad6babde7a0fb2ef855f3ad8e46206ce/academy/kfold-vs-stratified-kfold.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/kfold-vs-stratified-kfold.jpg",
+      "code": ""
+    },
+    {
+      "id": "grid-vs-randomized-search",
+      "track": "Machine Learning",
+      "series": "Model Evaluation & Tuning",
+      "title": "Grid Search vs Randomized Search",
+      "label": "",
+      "level": "Easy",
+      "minutes": 1,
+      "summary": "Compare two ways to find good model settings: try every combination, or try a random selection.",
+      "key_idea": "Random search needs fewer trials",
+      "steps": [
+        "Grid search tries every combination.",
+        "Randomized search tries only a fixed number of random combinations."
+      ],
+      "remember": "With many settings, start with randomized search.",
+      "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@61b1db8cad6babde7a0fb2ef855f3ad8e46206ce/academy/grid-vs-randomized-search.mp4",
+      "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/grid-vs-randomized-search.jpg",
+      "code": ""
+    }
+  ]
+}
