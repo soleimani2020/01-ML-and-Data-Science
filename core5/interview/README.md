@@ -6,10 +6,10 @@ Data science interview questions in two parts: **statistics and data analysis** 
 
 | Topic | Notebook | PDF | Online version |
 | --- | --- | --- | --- |
-| Exploratory Statistics | [Notebook](01_Exploratory_statistics_heart.ipynb) | [PDF](01_Exploratory_Statistics_50_Interview_Questions.pdf) | [Read online](https://claude.ai/artifact/1nUc8TUP4bmuQwGdcPACzN#daddc9bd-2bbe.mc0rfr0t44v.8879) |
-| Categorical Variables | [Notebook](02_Categorical_Variables_50_Interview_Questions.ipynb) | [PDF](02_Categorical_Variables_50_Interview_Questions.pdf) | [Read online](https://claude.ai/artifact/4dhsKPEV9XuZd6FQcFwgGw#86a0e9be-faa8.m121354g4w1.9738) |
-| T-Test | [Notebook](03_T_Test.ipynb) | [PDF](03_T_Test.pdf) | [Read online](https://claude.ai/artifact/WK3h8RnjqzYRfeZekfYP6s#d6a07105-6b33) |
-| Statistical Tests (Pearson, ANOVA, Chi-square) | [Notebook](04_Statistical_tests.ipynb) | [PDF](04_Statistical_tests.pdf) | [Read online](https://claude.ai/artifact/JXgbp7JNZLL69peHNfWRUw#7aa29845-edb0.mwwx21a5937.5531) |
+| Exploratory Statistics | [Notebook](Statistics_and_Data_Analysis/01_Exploratory_statistics_heart.ipynb) | [PDF](Statistics_and_Data_Analysis/01_Exploratory_Statistics_50_Interview_Questions.pdf) | [Read online](https://claude.ai/artifact/1nUc8TUP4bmuQwGdcPACzN#daddc9bd-2bbe.mc0rfr0t44v.8879) |
+| Categorical Variables | [Notebook](Statistics_and_Data_Analysis/02_Categorical_Variables_50_Interview_Questions.ipynb) | [PDF](Statistics_and_Data_Analysis/02_Categorical_Variables_50_Interview_Questions.pdf) | [Read online](https://claude.ai/artifact/4dhsKPEV9XuZd6FQcFwgGw#86a0e9be-faa8.m121354g4w1.9738) |
+| T-Test | [Notebook](Statistics_and_Data_Analysis/03_T_Test.ipynb) | [PDF](Statistics_and_Data_Analysis/03_T_Test.pdf) | [Read online](https://claude.ai/artifact/WK3h8RnjqzYRfeZekfYP6s#d6a07105-6b33) |
+| Statistical Tests (Pearson, ANOVA, Chi-square) | [Notebook](Statistics_and_Data_Analysis/04_Statistical_tests.ipynb) | [PDF](Statistics_and_Data_Analysis/04_Statistical_tests.pdf) | [Read online](https://claude.ai/artifact/JXgbp7JNZLL69peHNfWRUw#7aa29845-edb0.mwwx21a5937.5531) |
 | Hypothesis Tests (t-test, Pearson, ANOVA, Chi-square) | – | – | [Read online](https://claude.ai/artifact/SNdyTxRQ4JrWaufSaAQwZo#fa42a31f-fda2.mx3dzx4jnrk.10274) |
 | Data Quality | – | – | [Read online](https://claude.ai/artifact/KgqYq8QEXL4mU8RVm8eXQA#e9d6c8f5-0684.mt92aer7trh.64831) |
 

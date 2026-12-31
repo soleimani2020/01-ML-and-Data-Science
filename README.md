@@ -80,10 +80,11 @@ Please consult the README in each project directory for its specific dependencie
     │       └── 10_Scientific_Machine_Learning/
     └── core5/                         # Interview Preparation
         └── interview/
-            ├── 01_Exploratory_Statistics      # notebook + PDF
-            ├── 02_Categorical_Variables       # notebook + PDF
-            ├── 03_T_Test                      # notebook + PDF
-            ├── 04_Statistical_tests           # notebook + PDF
+            ├── Statistics_and_Data_Analysis/
+            │   ├── 01_Exploratory_Statistics      # notebook + PDF
+            │   ├── 02_Categorical_Variables       # notebook + PDF
+            │   ├── 03_T_Test                      # notebook + PDF
+            │   └── 04_Statistical_tests           # notebook + PDF
             └── LeetCode_pandas/               # pandas + SQL solutions, animations, videos
 
 ---
