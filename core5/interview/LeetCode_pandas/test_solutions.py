@@ -246,3 +246,16 @@ def test_department_highest_salary():
         assert sorted(result.values.tolist()) == [
             ["IT", "Jim", 90000], ["IT", "Max", 90000], ["Sales", "Sam", 100000]
         ]
+
+
+def test_find_managers():
+    employee = pd.DataFrame({
+        "id": [101, 102, 103, 104, 105, 106, 107],
+        "name": ["John", "Dan", "James", "Amy", "Anne", "Ron", "Tom"],
+        "department": ["A", "A", "A", "A", "A", "B", "B"],
+        "managerId": [None, 101, 101, 101, 101, 101, 102],
+    })
+    find_managers = load("20-managers-with-5-direct-reports").find_managers
+    assert find_managers(employee)["name"].tolist() == ["John"]
+    # John has only four people left
+    assert find_managers(employee.drop(index=5))["name"].tolist() == []

@@ -30,6 +30,7 @@ Each problem has a tested pandas solution, a SQL version, an animation and a nar
 | 184 | [Department Highest Salary](LeetCode_pandas/19-department-highest-salary/) | Rank inside each group |
 | 196 | [Delete Duplicate Emails](LeetCode_pandas/06-delete-duplicate-emails/) | Sort, then drop duplicates |
 | 511 | [Game Play Analysis I](LeetCode_pandas/07-game-play-analysis-1/) | Group and take the minimum |
+| 570 | [Managers with at Least 5 Direct Reports](LeetCode_pandas/20-managers-with-5-direct-reports/) | Group, count and merge back |
 | 577 | [Employee Bonus](LeetCode_pandas/08-employee-bonus/) | Left join and two conditions |
 | 584 | [Find Customer Referee](LeetCode_pandas/10-find-customer-referee/) | "Not equal" and empty values |
 | 586 | [Customer Placing the Largest Number of Orders](LeetCode_pandas/11-customer-with-most-orders/) | Count, then compare with the maximum |
