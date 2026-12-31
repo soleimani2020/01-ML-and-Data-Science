@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>History</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <h1>History</h1>
+
+  <table>
+    <tr>
+      <th>Time</th>
+      <th>File</th>
+      <th>Health</th>
+      <th>Status</th>
+    </tr>
+    {% for time, filename, health, status in rows %}
+    <tr>
+      <td>{{ time }}</td>
+      <td>{{ filename }}</td>
+      <td>{{ health }}%</td>
+      <td class="{{ status }}">{{ status }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+
+  <p><a href="/">Check another battery</a></p>
+</body>
+</html>

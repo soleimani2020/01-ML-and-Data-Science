@@ -1,0 +1,22 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 600px;
+  margin: 60px auto;
+}
+
+button {
+  background: teal;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+}
+
+.good { color: green; }
+.ageing { color: darkorange; }
+.replace { color: red; }
+
+.chart { width: 100%; }
+.error { color: red; }
+
+table { width: 100%; }
+th, td { text-align: left; padding: 8px; }

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Battery result</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <h1 class="{{ result.status }}">{{ result.health }}%</h1>
+  <p>Status: <strong>{{ result.status }}</strong></p>
+
+  <img class="chart" src="data:image/png;base64,{{ chart }}" alt="Charging curve">
+
+  <p><a href="/">Check another battery</a></p>
+</body>
+</html>
