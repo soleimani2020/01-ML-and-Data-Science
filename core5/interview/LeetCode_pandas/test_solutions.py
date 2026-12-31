@@ -228,3 +228,21 @@ def test_consecutive_numbers():
     ):
         logs = pd.DataFrame({"id": range(1, len(numbers) + 1), "num": numbers})
         assert consecutive_numbers(logs)["ConsecutiveNums"].tolist() == expected
+
+
+def test_department_highest_salary():
+    # Henry earns the maximum of IT, but he works in Sales
+    employee = pd.DataFrame({
+        "id": [1, 2, 3, 4, 5],
+        "name": ["Joe", "Jim", "Henry", "Sam", "Max"],
+        "salary": [70000, 90000, 90000, 100000, 90000],
+        "departmentId": [1, 1, 2, 2, 1],
+    })
+    department = pd.DataFrame({"id": [1, 2], "name": ["IT", "Sales"]})
+    solution = load("19-department-highest-salary")
+    for function in (solution.department_highest_salary, solution.department_highest_salary_max):
+        result = function(employee.copy(), department)
+        assert list(result.columns) == ["Department", "Employee", "Salary"]
+        assert sorted(result.values.tolist()) == [
+            ["IT", "Jim", 90000], ["IT", "Max", 90000], ["Sales", "Sam", 100000]
+        ]

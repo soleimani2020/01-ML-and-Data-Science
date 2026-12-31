@@ -27,6 +27,7 @@ Each problem has a tested pandas solution, a SQL version, an animation and a nar
 | 181 | [Employees Earning More Than Their Managers](LeetCode_pandas/03-employees-earning-more-than-managers/) | Self join |
 | 182 | [Duplicate Emails](LeetCode_pandas/04-duplicate-emails/) | Group and count |
 | 183 | [Customers Who Never Order](LeetCode_pandas/05-customers-who-never-order/) | Anti join |
+| 184 | [Department Highest Salary](LeetCode_pandas/19-department-highest-salary/) | Rank inside each group |
 | 196 | [Delete Duplicate Emails](LeetCode_pandas/06-delete-duplicate-emails/) | Sort, then drop duplicates |
 | 511 | [Game Play Analysis I](LeetCode_pandas/07-game-play-analysis-1/) | Group and take the minimum |
 | 577 | [Employee Bonus](LeetCode_pandas/08-employee-bonus/) | Left join and two conditions |
