@@ -24,7 +24,8 @@
       "remember": "\"Every person\" in the question is the signal for a left join.",
       "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@21a65b03acee1a092cab546f41dc563d40c83ee1/core5/interview/LeetCode_pandas/01-combine-two-tables/video.mp4",
       "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-175-combine-two-tables.jpg",
-      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/01-combine-two-tables"
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/01-combine-two-tables",
+      "featured": false
     },
     {
       "id": "leetcode-176-second-highest-salary",
@@ -45,7 +46,8 @@
       "remember": "Without `drop_duplicates`, the second place can be the highest salary again.",
       "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@58a1e30ed0636eb96b4b3ce794be7a3f580ce641/leetcode/17-second-highest-salary.mp4",
       "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-176-second-highest-salary.jpg",
-      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/17-second-highest-salary"
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/17-second-highest-salary",
+      "featured": false
     },
     {
       "id": "leetcode-178-rank-scores",
@@ -65,7 +67,8 @@
       "remember": "`dense` gives 1, 1, 2. `min` gives 1, 1, 3. `first` gives 1, 2, 3.",
       "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@21a65b03acee1a092cab546f41dc563d40c83ee1/core5/interview/LeetCode_pandas/02-rank-scores/video.mp4",
       "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-178-rank-scores.jpg",
-      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/02-rank-scores"
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/02-rank-scores",
+      "featured": false
     },
     {
       "id": "leetcode-180-consecutive-numbers",
@@ -86,7 +89,8 @@
       "remember": "`shift` uses the order of the rows. If the table is not sorted by `id`, sort it first. `shift` in pandas is `LAG` in SQL.",
       "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@94e2e107107299d8bed49fab004412a6b812f830/leetcode/18-consecutive-numbers.mp4",
       "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-180-consecutive-numbers.jpg",
-      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/18-consecutive-numbers"
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/18-consecutive-numbers",
+      "featured": true
     },
     {
       "id": "leetcode-181-employees-earning-more-than-managers",
@@ -106,7 +110,8 @@
       "remember": "People without a manager have no match, so the inner join drops them.",
       "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@21a65b03acee1a092cab546f41dc563d40c83ee1/core5/interview/LeetCode_pandas/03-employees-earning-more-than-managers/video.mp4",
       "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-181-employees-earning-more-than-managers.jpg",
-      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/03-employees-earning-more-than-managers"
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/03-employees-earning-more-than-managers",
+      "featured": false
     },
     {
       "id": "leetcode-182-duplicate-emails",
@@ -126,7 +131,8 @@
       "remember": "In SQL, `HAVING` filters after grouping, `WHERE` filters before.",
       "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@21a65b03acee1a092cab546f41dc563d40c83ee1/core5/interview/LeetCode_pandas/04-duplicate-emails/video.mp4",
       "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-182-duplicate-emails.jpg",
-      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/04-duplicate-emails"
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/04-duplicate-emails",
+      "featured": false
     },
     {
       "id": "leetcode-183-customers-who-never-order",
@@ -146,7 +152,8 @@
       "remember": "\"Never\" in the question is the signal for a left join followed by `isna()`.",
       "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@21a65b03acee1a092cab546f41dc563d40c83ee1/core5/interview/LeetCode_pandas/05-customers-who-never-order/video.mp4",
       "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-183-customers-who-never-order.jpg",
-      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/05-customers-who-never-order"
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/05-customers-who-never-order",
+      "featured": false
     },
     {
       "id": "leetcode-184-department-highest-salary",
@@ -167,7 +174,8 @@
       "remember": "`method=\"min\"` gives equal salaries the same rank, so nobody in first place is lost. `groupby` with `rank` in pandas is `RANK() OVER (PARTITION BY ...)` in SQL.",
       "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@fb1b113714844cbc29002acbf06b6e3f8144d409/leetcode/19-department-highest-salary.mp4",
       "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-184-department-highest-salary.jpg",
-      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/19-department-highest-salary"
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/19-department-highest-salary",
+      "featured": true
     },
     {
       "id": "leetcode-196-delete-duplicate-emails",
@@ -186,7 +194,8 @@
       "remember": "\"Modify in place\" means `inplace=True`, no `person =` in front, and no `return`.",
       "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@fa3ce26e83a7370ecb27896ad1a67cb456a0a45e/core5/interview/LeetCode_pandas/06-delete-duplicate-emails/video.mp4",
       "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-196-delete-duplicate-emails.jpg",
-      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/06-delete-duplicate-emails"
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/06-delete-duplicate-emails",
+      "featured": false
     },
     {
       "id": "leetcode-511-game-play-analysis-1",
@@ -206,7 +215,8 @@
       "remember": "`min()` gives one row per group. `transform(\"min\")` keeps all rows.",
       "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@193cba5ec7f8c665217df4300298df2f25dc9618/leetcode/07-game-play-analysis-1.mp4",
       "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-511-game-play-analysis-1.jpg",
-      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/07-game-play-analysis-1"
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/07-game-play-analysis-1",
+      "featured": false
     },
     {
       "id": "leetcode-570-managers-with-5-direct-reports",
@@ -227,7 +237,8 @@
       "remember": "Merge `id` with `managerId`. If you merge `managerId` with `managerId`, you get the five employees and not their manager.",
       "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@f9ee398b87058b804f7a355262edb025e65a1fe5/leetcode/20-managers-with-5-direct-reports.mp4",
       "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-570-managers-with-5-direct-reports.jpg",
-      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/20-managers-with-5-direct-reports"
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/20-managers-with-5-direct-reports",
+      "featured": false
     },
     {
       "id": "leetcode-577-employee-bonus",
@@ -247,7 +258,8 @@
       "remember": "`NaN < 1000` is `False`, so you need `isna()` to keep employees without a bonus.",
       "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@9a5e4910e1e61fbff06e1872e90bd7bbc44c2c48/leetcode/08-employee-bonus.mp4",
       "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-577-employee-bonus.jpg",
-      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/08-employee-bonus"
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/08-employee-bonus",
+      "featured": false
     },
     {
       "id": "leetcode-584-find-customer-referee",
@@ -267,7 +279,8 @@
       "remember": "In SQL, and in pandas with the type `Int64`, an empty value compared with 2 is \"unknown\", so the row is lost. With `float64`, `NaN != 2` is `True`. With `isna()`, the code is right in both cases.",
       "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@108a50f6206d04f4840f7097e3442f6b60082cf2/leetcode/10-find-customer-referee.mp4",
       "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-584-find-customer-referee.jpg",
-      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/10-find-customer-referee"
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/10-find-customer-referee",
+      "featured": false
     },
     {
       "id": "leetcode-586-customer-with-most-orders",
@@ -288,7 +301,8 @@
       "remember": "`== max_count` keeps every winner if there is a tie. Sorting and taking the first row keeps only one.",
       "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@d153303f70c08e757cfaf1c611231a3d68627564/leetcode/11-customer-with-most-orders.mp4",
       "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-586-customer-with-most-orders.jpg",
-      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/11-customer-with-most-orders"
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/11-customer-with-most-orders",
+      "featured": false
     },
     {
       "id": "leetcode-595-big-countries",
@@ -308,7 +322,8 @@
       "remember": "Use `|` for \"or\" and `&` for \"and\".",
       "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@5ab58c34d67da454d070c2eb47a3ddcb077885c9/leetcode/12-big-countries.mp4",
       "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-595-big-countries.jpg",
-      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/12-big-countries"
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/12-big-countries",
+      "featured": false
     },
     {
       "id": "leetcode-596-classes-with-at-least-5-students",
@@ -329,7 +344,8 @@
       "remember": "\"At least 5\" means `>= 5`. With `> 5`, a class with exactly five students is lost.",
       "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@f5d39524e10b336945b9c50e1e68f44b07043b0f/leetcode/09-classes-with-at-least-5-students.mp4",
       "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-596-classes-with-at-least-5-students.jpg",
-      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/09-classes-with-at-least-5-students"
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/09-classes-with-at-least-5-students",
+      "featured": false
     },
     {
       "id": "leetcode-607-sales-person",
@@ -351,7 +367,8 @@
       "remember": "Keeping the orders that are not from RED is wrong. Pam sold to YELLOW and to RED, so she would stay in the result.",
       "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@00edd2a014902df33e6ce84fecc2e2437d18f423/leetcode/13-sales-person.mp4",
       "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-607-sales-person.jpg",
-      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/13-sales-person"
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/13-sales-person",
+      "featured": false
     },
     {
       "id": "leetcode-610-triangle-judgement",
@@ -371,7 +388,8 @@
       "remember": "`np.where(condition, value if True, value if False)` is the pandas version of `CASE WHEN` in SQL.",
       "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@25d3aa7d051ab3491636d28aa287551b6895c576/leetcode/14-triangle-judgement.mp4",
       "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-610-triangle-judgement.jpg",
-      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/14-triangle-judgement"
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/14-triangle-judgement",
+      "featured": true
     },
     {
       "id": "leetcode-619-biggest-single-number",
@@ -392,7 +410,8 @@
       "remember": "Always check what happens when the filter leaves no rows.",
       "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@d7be82d851edca562e02aaeecc2c6248b4919ed0/leetcode/15-biggest-single-number.mp4",
       "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-619-biggest-single-number.jpg",
-      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/15-biggest-single-number"
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/15-biggest-single-number",
+      "featured": false
     },
     {
       "id": "leetcode-620-not-boring-movies",
@@ -412,7 +431,8 @@
       "remember": "`% 2 == 1` means odd, `% 2 == 0` means even.",
       "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@be75427988710fb79d3c2c599fb78f5505a41490/leetcode/16-not-boring-movies.mp4",
       "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/leetcode-620-not-boring-movies.jpg",
-      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/16-not-boring-movies"
+      "code": "https://github.com/soleimani2020/01-ML-and-Data-Science/tree/main/core5/interview/LeetCode_pandas/16-not-boring-movies",
+      "featured": false
     },
     {
       "id": "kfold-vs-stratified-kfold",
@@ -431,7 +451,8 @@
       "remember": "For classification with unbalanced classes, use stratified k-fold.",
       "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@61b1db8cad6babde7a0fb2ef855f3ad8e46206ce/academy/kfold-vs-stratified-kfold.mp4",
       "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/kfold-vs-stratified-kfold.jpg",
-      "code": ""
+      "code": "",
+      "featured": true
     },
     {
       "id": "grid-vs-randomized-search",
@@ -450,7 +471,8 @@
       "remember": "With many settings, start with randomized search.",
       "video": "https://cdn.jsdelivr.net/gh/soleimani2020/01-ML-and-Data-Science@61b1db8cad6babde7a0fb2ef855f3ad8e46206ce/academy/grid-vs-randomized-search.mp4",
       "thumbnail": "https://raw.githubusercontent.com/soleimani2020/01-ML-and-Data-Science/main/academy/thumbs/grid-vs-randomized-search.jpg",
-      "code": ""
+      "code": "",
+      "featured": true
     }
   ]
 }
