@@ -17,7 +17,6 @@ Data science interview questions in two parts: **statistics and data analysis** 
 
 Each problem has a tested pandas solution, a SQL version, an animation and a narrated video. [Open the folder](LeetCode_pandas/)
 
-![Example: customers who never order](LeetCode_pandas/05-customers-who-never-order/animation.gif)
 
 | LeetCode | Problem | Key idea |
 | --- | --- | --- |
